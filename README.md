@@ -9,9 +9,6 @@
 농지 실거래가, 지가변동률, 경지면적 공공데이터를 정리해 시도별로 비교하고 시각화한 팀 프로젝트입니다. `Processing_Land` 모듈의 데이터 전처리와 시각화를 맡았습니다. Python(pandas, numpy, matplotlib)으로 작업했습니다.
 - 저장소: https://github.com/sun-yu1219/data-project
 
-### Baekjoon_Repository (개인 학습, 2026.02)
-백준 온라인 저지 문제를 C 언어로 풀고 정리한 저장소입니다. 38문제를 풀었습니다.
-
 ### my-portfolio
 지금 보고 있는 이 저장소로, GitHub 소개 README입니다.
 
